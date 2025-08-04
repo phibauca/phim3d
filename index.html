@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HoatHinh3D</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #111; color: #fff; }
+    header { background: #222; padding: 20px; text-align: center; font-size: 24px; }
+    .movie-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 20px; }
+    .movie-card { background: #333; border-radius: 10px; overflow: hidden; cursor: pointer; transition: transform 0.2s; }
+    .movie-card:hover { transform: scale(1.05); }
+    .movie-card img { width: 100%; height: auto; display: block; }
+    .movie-title { padding: 10px; font-size: 18px; text-align: center; }
+    footer { text-align: center; padding: 20px; background: #222; }
+  </style>
+</head>
+<body>
+  <header>HoatHinh3D</header>
+
+  <div class="movie-grid">
+    <div class="movie-card">
+      <img src="https://via.placeholder.com/300x400?text=Movie+1" alt="Movie 1">
+      <div class="movie-title">Movie Title 1</div>
+    </div>
+    <div class="movie-card">
+      <img src="https://via.placeholder.com/300x400?text=Movie+2" alt="Movie 2">
+      <div class="movie-title">Movie Title 2</div>
+    </div>
+    <div class="movie-card">
+      <img src="https://via.placeholder.com/300x400?text=Movie+3" alt="Movie 3">
+      <div class="movie-title">Movie Title 3</div>
+    </div>
+    <!-- Add more movies here -->
+  </div>
+
+  <footer>
+    &copy; 2025 HoatHinh3D
+  </footer>
+</body>
+</html>
